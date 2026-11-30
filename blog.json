@@ -1270,5 +1270,37 @@
   "title_en": "Partners and siblings",
   "hook_es": "Adidas y Puma existen porque dos hermanos no acordaron quién decide. Seis reglas para que la sociedad dure más que la discusión.",
   "hook_en": "Adidas and Puma exist because two brothers never agreed on who decides. Six rules for a sibling partnership that outlasts the argument."
+ },
+ {
+  "slug": "transfer-pricing-6-rules-intercompany-pricing-between-group-companies",
+  "image": "library/build-2e887cbb27.jpg",
+  "title_es": "El precio entre tus empresas",
+  "title_en": "The price between your companies",
+  "hook_es": "GlaxoSmithKline pagó 3.400 millones de dólares al IRS por un precio entre sus propias empresas. Revisa el tuyo antes que Hacienda.",
+  "hook_en": "GlaxoSmithKline paid the IRS $3.4 billion over a price between its own companies. Check yours before the tax office does."
+ },
+ {
+  "slug": "dealer-distribution-agreements-6-rules-exclusivity-territory-termination",
+  "image": "library/stone-9f761dc78b.jpg",
+  "title_es": "Firma pensando en la salida",
+  "title_en": "Sign with the exit in mind",
+  "hook_es": "En 2009 Chrysler cortó 789 concesionarios en menos de cuatro semanas. Tu contrato de distribución debe protegerte también al final.",
+  "hook_en": "In 2009 Chrysler cut 789 dealers in under four weeks. Your distribution agreement should protect you at the end, too."
+ },
+ {
+  "slug": "apprenticeship-program-6-rules-grow-your-own-skilled-technicians",
+  "image": "library/power-1de7eec26e.jpg",
+  "title_es": "Forma a tus propios técnicos",
+  "title_en": "Grow your own technicians",
+  "hook_es": "El técnico que necesitas no está en ningún portal de empleo. Un programa de aprendices convierte a un principiante en tu mejor técnico.",
+  "hook_en": "The technician you need is not on a job board. An apprenticeship program can turn a beginner into your best technician."
+ },
+ {
+  "slug": "permanent-establishment-6-rules-before-hiring-abroad-creates-tax-bill",
+  "image": "library/miami-db2e466092.jpg",
+  "title_es": "¿Tu fichaje tributa fuera?",
+  "title_en": "Could your hire trigger tax?",
+  "hook_es": "Un solo comercial trabajando desde casa en otro país puede dar a ese país derecho a gravar tu beneficio. Detecta el riesgo a tiempo.",
+  "hook_en": "One salesperson working from home abroad can give that country a claim on your profits. Find the exposure early."
  }
 ]
