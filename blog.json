@@ -1302,5 +1302,45 @@
   "title_en": "Could your hire trigger tax?",
   "hook_es": "Un solo comercial trabajando desde casa en otro país puede dar a ese país derecho a gravar tu beneficio. Detecta el riesgo a tiempo.",
   "hook_en": "One salesperson working from home abroad can give that country a claim on your profits. Find the exposure early."
+ },
+ {
+  "slug": "family-council-6-rules-run-family-meetings-that-settle-decisions",
+  "image": "library/stone-ce8f20492c.jpg",
+  "title_es": "Decidir antes de discutir",
+  "title_en": "Decide before you argue",
+  "hook_es": "La comida del domingo no es un consejo de familia. Seis reglas para reuniones que deciden antes de que llegue el conflicto.",
+  "hook_en": "Sunday lunch is not a family council. Six rules for meetings that settle things before they turn into fights."
+ },
+ {
+  "slug": "repatriating-profits-6-rules-bring-cash-home-foreign-subsidiary-withholding-tax",
+  "image": "/images/blog/port-of-miami-container-terminal-aerial.jpg",
+  "title_es": "El camino de vuelta",
+  "title_en": "The way back home",
+  "hook_es": "Una filial rentable puede dejarte sin caja en casa. Mira bien el camino que sigue el dinero antes de traerlo de vuelta.",
+  "hook_en": "A profitable subsidiary can still leave you short at home. Check the route your money takes before you bring it back."
+ },
+ {
+  "slug": "brand-licensing-6-rules-before-you-let-another-company-use-your-name",
+  "image": "/images/blog/brand-licensing-blank-hang-tag-red-garment.jpg",
+  "title_es": "Antes de ceder tu nombre",
+  "title_en": "Before you lend your name",
+  "hook_es": "Un canon parece dinero fácil hasta que un producto que no fabricaste daña el nombre que tardaste décadas en construir.",
+  "hook_en": "A royalty check looks like free money until a product you never made damages the name you spent decades building."
+ },
+ {
+  "slug": "erp-implementation-6-rules-before-you-replace-your-business-system",
+  "image": "library/power-62ed6a5a35.jpg",
+  "title_es": "El primer día, facturar",
+  "title_en": "Invoice on day one",
+  "hook_es": "Un plan de 19 millones de libras acabó costando 128. Seis reglas antes de cambiar el sistema con el que entregas y cobras.",
+  "hook_en": "A £19 million plan became a £128 million bill. Six rules before you change the system you use to ship and get paid."
+ },
+ {
+  "slug": "13-week-cash-flow-forecast-6-rules-see-a-cash-shortfall-early",
+  "image": "/images/blog/13-week-cash-flow-forecast-calendar-planning.jpg",
+  "title_es": "Trece semanas de ventaja",
+  "title_en": "Thirteen weeks of warning",
+  "hook_es": "Carillion cayó debiendo casi 7.000 millones de libras con 29 en el banco. ¿Verías tu hueco de caja trece semanas antes?",
+  "hook_en": "Carillion fell owing nearly £7 billion with £29 million in the bank. Would you see your own cash gap 13 weeks early?"
  }
 ]
