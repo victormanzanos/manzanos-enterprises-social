@@ -1342,5 +1342,45 @@
   "title_en": "Thirteen weeks of warning",
   "hook_es": "Carillion cayó debiendo casi 7.000 millones de libras con 29 en el banco. ¿Verías tu hueco de caja trece semanas antes?",
   "hook_en": "Carillion fell owing nearly £7 billion with £29 million in the bank. Would you see your own cash gap 13 weeks early?"
+ },
+ {
+  "slug": "asset-purchase-vs-stock-purchase-6-rules-before-you-buy-a-business",
+  "image": "/images/blog/asset-vs-stock-purchase-signature-line.jpg",
+  "title_es": "Activos o acciones",
+  "title_en": "Assets or shares",
+  "hook_es": "Mismo negocio, mismo precio, operación muy distinta. Con las acciones heredas la historia; con activos, puedes olvidar algo vital.",
+  "hook_en": "Same business, same price, very different deal. Buy the shares and inherit the history. Buy the assets and you may forget something vital."
+ },
+ {
+  "slug": "pre-mortem-6-rules-find-why-a-deal-will-fail-before-you-sign",
+  "image": "/images/blog/premortem-colleagues-whiteboard-strategy.jpg",
+  "title_es": "Imagina que ya fracasó",
+  "title_en": "Imagine it already failed",
+  "hook_es": "No preguntes qué podría salir mal. Di que ya fracasó y pregunta por qué. Así salen los riesgos que tu entusiasmo esconde.",
+  "hook_en": "Don't ask what could go wrong. Say it already failed and ask why. It surfaces the risks your enthusiasm is hiding."
+ },
+ {
+  "slug": "bad-news-early-6-rules-speak-up-culture-leaders-hear-problems",
+  "image": "/images/blog/bad-news-leadership-meeting-listening.jpg",
+  "title_es": "Todo en verde",
+  "title_en": "All green",
+  "hook_es": "Ford perdía miles de millones y todo estaba en verde. Casi nunca es que nadie lo sepa: es que contártelo sale caro.",
+  "hook_en": "Ford was losing billions and every slide was green. Rarely does nobody know. Telling you just feels too expensive."
+ },
+ {
+  "slug": "sales-agent-abroad-6-rules-before-you-sign-commercial-agency-agreement",
+  "image": "/images/blog/sales-agent-agreement-handshake.jpg",
+  "title_es": "El agente que sale caro",
+  "title_en": "The agent who costs more",
+  "hook_es": "Sin stock ni nómina, parece la vía barata. Al romper el contrato, puedes deber un año de comisiones. Lee antes de firmar.",
+  "hook_en": "No stock, no payroll: it looks cheap. End the contract and you may owe a year of commission. Read before you sign."
+ },
+ {
+  "slug": "business-insurance-6-rules-cover-risks-that-could-end-a-company",
+  "image": "/images/blog/business-insurance-storm-over-industrial-building.jpg",
+  "title_es": "La exclusión que te cuesta",
+  "title_en": "The exclusion that costs",
+  "hook_es": "Merck perdió unos 1.400 millones por un ciberataque y litigó por una sola exclusión. Revisa la tuya antes de necesitarla.",
+  "hook_en": "Merck lost about $1.4 billion to a cyberattack, then litigated over one exclusion. Check yours before you need it."
  }
 ]
