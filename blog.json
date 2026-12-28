@@ -1422,5 +1422,45 @@
   "title_en": "Earnouts You Can Actually Collect",
   "hook_es": "Los compradores pagan apenas uno de cada cinco dólares del earnout máximo. Seis reglas de redacción para que el segundo pago se gane.",
   "hook_en": "Buyers pay about one dollar in five of the maximum earnout. Six drafting rules so the second payment is earned, not argued."
+ },
+ {
+  "slug": "non-compete-business-sale-6-rules-protect-what-you-paid-for",
+  "image": "/images/blog/non-compete-business-sale-handshake-agreement.jpg",
+  "title_es": "Compra una empresa, no un rival",
+  "title_en": "Buy a company, not a rival",
+  "hook_es": "Buena parte de lo que pagas se va si el vendedor abre un rival. Seis reglas para que el pacto de no competencia se pueda exigir.",
+  "hook_en": "Much of what you pay for walks out the door if the seller opens a rival. Six rules to make a non-compete enforceable."
+ },
+ {
+  "slug": "strategic-priorities-6-rules-choose-three-goals-that-run-a-multi-business-group",
+  "image": "/images/blog/three-priorities-whiteboard-sticky-notes-planning.jpg",
+  "title_es": "Catorce prioridades son cero",
+  "title_en": "Fourteen priorities is zero",
+  "hook_es": "Pide a cinco directivos las tres prioridades y verás cómo se dispersan. Seis reglas para quedarte con las que mueven el negocio.",
+  "hook_en": "Ask five managers for the top three priorities and watch the answers scatter. Six rules to keep the goals that move the business."
+ },
+ {
+  "slug": "product-line-pruning-6-rules-cut-products-without-losing-best-customers",
+  "image": "/images/blog/product-line-pruning-shears-wooden-table.jpg",
+  "title_es": "Podar para crecer",
+  "title_en": "Prune to grow",
+  "hook_es": "Apple pasó de 350 productos a diez. Seis reglas para podar tu gama sin perder a los clientes que importan.",
+  "hook_en": "Apple cut its range from about 350 products to ten. Six rules to prune yours without losing the customers who matter."
+ },
+ {
+  "slug": "export-credit-insurance-6-rules-protect-margin-when-foreign-buyer-stops-paying",
+  "image": "/images/blog/export-credit-insurance-port-cranes-containers.jpg",
+  "title_es": "Cuando el buen cliente no paga",
+  "title_en": "When a good buyer stops paying",
+  "hook_es": "Una factura impagada puede borrar el margen de diez envíos. Seis reglas para asegurar, repercutir y reclamar bien.",
+  "hook_en": "One unpaid invoice can erase the margin of ten shipments. Six rules to insure, price in and claim properly."
+ },
+ {
+  "slug": "wire-fraud-6-rules-stop-fake-invoice-email-before-payment-leaves-your-bank",
+  "image": "/images/blog/wire-fraud-verify-payment-cheques-laptop.jpg",
+  "title_es": "La factura falsa que parece real",
+  "title_en": "The fake invoice that looks real",
+  "hook_es": "El estafador no hackea tu banco: escribe a tu contable. Seis reglas para que un email nunca mueva tu dinero.",
+  "hook_en": "The fraudster doesn't hack your bank, he emails your accountant. Six rules so an email never moves your money."
  }
 ]
